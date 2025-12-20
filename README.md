@@ -88,9 +88,6 @@ Building modern web applications and exploring the intersection of software & ro
 <img src="https://github-readme-stats.vercel.app/api?username=Parvverma&show_icons=true&theme=tokyonight" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Parvverma&theme=tokyonight" />
-</p>
 
 ---
 
